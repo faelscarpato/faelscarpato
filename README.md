@@ -15,8 +15,7 @@
 
   <img width="AUTO" height="300" alt="image" src="https://github.com/user-attachments/assets/333d4cf2-7a53-407e-870d-67c994f32cf3" />
 
-
-
+    
   <br><br>
 
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=31&pause=1000&color=46F700&center=true&vCenter=true&width=600&lines=Rafael+Scarpato;Designer+Gr%C3%A1fico+%26+Front-end;Criador+sem+Limite;Interfaces+%7C+Sistemas+%7C+Experi%C3%AAncias;Do+Design+ao+Full+Stack" alt="Typing SVG" /></a>
