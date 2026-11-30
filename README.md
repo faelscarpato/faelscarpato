@@ -11,13 +11,15 @@
 
 <!-- HERO SECTION (Banner dinâmico) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=84CC16&height=200&section=header&text=Rafael%20Scarpato&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Designer%20%26%20Front-end&descAlignY=55&descAlign=50" width="100%" />
+ 
+
+  <img width="AUTO" height="300" alt="image" src="https://github.com/user-attachments/assets/333d4cf2-7a53-407e-870d-67c994f32cf3" />
+
+
 
   <br><br>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=84CC16&width=500&lines=Designer+Gr%C3%A1fico+%26+Front-end;Criador+sem+Limite;Interfaces+%7C+Sistemas+%7C+Experi%C3%AAncias;Do+Design+ao+Full+Stack" alt="Typing SVG" />
-  </a>
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=31&pause=1000&color=46F700&center=true&vCenter=true&width=600&lines=Rafael+Scarpato;Designer+Gr%C3%A1fico+%26+Front-end;Criador+sem+Limite;Interfaces+%7C+Sistemas+%7C+Experi%C3%AAncias;Do+Design+ao+Full+Stack" alt="Typing SVG" /></a>
   <br>
   <i>Transformo ideias em interfaces, sistemas e experiências visuais que fazem sentido na prática.</i>
 </div>
