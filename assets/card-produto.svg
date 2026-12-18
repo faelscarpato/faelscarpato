@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="360" viewBox="0 0 400 360" role="img" aria-labelledby="title desc">
-  <title id="title">Produto &amp; Interface</title>
-  <desc id="desc">Produto &amp; Interface</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="216" viewBox="0 0 1200 216" role="img" aria-labelledby="title desc">
+  <title id="title">Produto &amp; Interface — Identidade visual, UI/UX e experiências web com personalidade.</title>
+  <desc id="desc">Produto &amp; Interface — Identidade visual, UI/UX e experiências web com personalidade.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B100C"/>
@@ -20,31 +20,27 @@
     </pattern>
   </defs>
   
-  <rect width="400" height="360" rx="26" fill="url(#bg)"/>
-  <rect width="400" height="360" rx="26" fill="url(#grid)"/>
-  <rect x="1" y="1" width="398" height="358" rx="25" fill="none" stroke="#2A382E" stroke-width="2"/>
+  <rect width="1200" height="216" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="216" rx="26" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="214" rx="25" fill="none" stroke="#2A382E" stroke-width="2"/>
 
-      <circle cx="352" cy="28" r="150" fill="#FF5C8A" opacity="0.10"/>
-      <text x="34" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#FF5C8A" text-anchor="start" letter-spacing="2">01</text>
-      <circle cx="330" cy="78" r="52" fill="#FFFFFF" fill-opacity="0.04" stroke="#FF5C8A" stroke-opacity="0.45"/>
-      <path d="M312 98 L346 60 L358 72 L324 106 L306 110 Z" fill="none" stroke="#FF5C8A" stroke-width="5" stroke-linejoin="round"/><circle cx="338" cy="86" r="5" fill="#FF5C8A"/>
-      <text x="34" y="142" font-family="Inter, Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="#F4F7F2" text-anchor="start">Produto &amp;</text>
-      <text x="34" y="186" font-family="Inter, Arial, Helvetica, sans-serif" font-size="38" font-weight="900" fill="#FF5C8A" text-anchor="start">Interface</text>
-      <text x="34" y="230" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#A9B7AB" text-anchor="start">Identidade visual, UI/UX e</text>
-<text x="34" y="257" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#A9B7AB" text-anchor="start">experiências web com</text>
-<text x="34" y="284" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#A9B7AB" text-anchor="start">personalidade própria.</text>
+      <circle cx="1120" cy="0" r="190" fill="#FF5C8A" opacity="0.10"/>
+      <circle cx="112" cy="108" r="66" fill="#FFFFFF" fill-opacity="0.04" stroke="#FF5C8A" stroke-opacity="0.5"/>
+      <path d="M94 128 L128 90 L140 102 L106 136 L88 140 Z" fill="none" stroke="#FF5C8A" stroke-width="5" stroke-linejoin="round"/><circle cx="120" cy="116" r="5" fill="#FF5C8A"/>
+      <text x="238" y="82" font-family="Inter, Arial, Helvetica, sans-serif" font-size="46" font-weight="900" fill="#F4F7F2" text-anchor="start">Produto &amp; Interface</text>
+      <text x="238" y="124" font-family="Inter, Arial, Helvetica, sans-serif" font-size="27" font-weight="500" fill="#A9B7AB" text-anchor="start">Identidade visual, UI/UX e experiências web com personalidade.</text>
       
     <g>
-      <rect x="34" y="292" width="94" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FF5C8A" stroke-opacity="0.55"/>
-      <text x="81.0" y="316" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F4F7F2" text-anchor="middle" letter-spacing="0.4">BRANDING</text>
+      <rect x="238" y="142" width="118" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FF5C8A" stroke-opacity="0.55"/>
+      <text x="297.0" y="166" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F4F7F2" text-anchor="middle" letter-spacing="0.4">BRANDING</text>
     </g>
     <g>
-      <rect x="138" y="292" width="70" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FF5C8A" stroke-opacity="0.55"/>
-      <text x="173.0" y="316" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F4F7F2" text-anchor="middle" letter-spacing="0.4">UI/UX</text>
+      <rect x="368" y="142" width="88" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FF5C8A" stroke-opacity="0.55"/>
+      <text x="412.0" y="166" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F4F7F2" text-anchor="middle" letter-spacing="0.4">UI/UX</text>
     </g>
     <g>
-      <rect x="218" y="292" width="70" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FF5C8A" stroke-opacity="0.55"/>
-      <text x="253.0" y="316" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F4F7F2" text-anchor="middle" letter-spacing="0.4">WEBGL</text>
+      <rect x="468" y="142" width="88" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.045" stroke="#FF5C8A" stroke-opacity="0.55"/>
+      <text x="512.0" y="166" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#F4F7F2" text-anchor="middle" letter-spacing="0.4">WEBGL</text>
     </g>
     
 </svg>
